@@ -3,3 +3,4 @@
 
 **Blocks:**  
 **Machines:**  
+[Coal Generator](https://github.com/Albert-Einholz/Einholzscher-Tech-Mod/wiki/Coal-Generator)  
