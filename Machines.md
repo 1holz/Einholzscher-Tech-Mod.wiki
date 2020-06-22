@@ -1,2 +1,2 @@
 # Machines
-All blocks doing some sort of processing are machines. 
+All blocks doing some sort of processing are machines. What and how they process something can be configured with recipes in datapacks (see the default machine recipes as the syntax is different to the vanilla recipes). They can import and export items, fluids(wip), power by configuring the sideconfig. Tipp: You can double transfer rates if on machine import and the other machine exports.
