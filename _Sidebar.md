@@ -8,5 +8,5 @@
 [Ore Grower](https://github.com/Albert-Einholz/Einholzscher-Tech-Mod/wiki/Ore-Grower)  
 
 **Items:**  
-**Tools:**
+**Tools:**  
 [Wrench](https://github.com/Albert-Einholz/Einholzscher-Tech-Mod/wiki/Wrench)  
